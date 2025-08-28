@@ -1,0 +1,49 @@
+name: foodgo
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  drop_down_list: ^2.0.0
+  water_drop_nav_bar: ^2.2.2
+  slide_popup_dialog_null_safety: ^1.0.0
+  awesome_dialog: ^3.2.1
+  birth_picker: ^1.2.0
+  free_map: ^2.3.0
+  icons_launcher: ^3.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+icons_launcher:
+  image_path: "images/1.png"
+  platforms:
+    android:
+      enable: true
+    ios:
+      enable: true
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - images/
+    - images/combos/
+    - images/sliders/
+    - images/classic/
+    - images/contacts/
+
+  fonts:
+    - family: italic
+      fonts:
+        - asset: fonts/Pacifico-Regular.ttf
